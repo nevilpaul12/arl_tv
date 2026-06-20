@@ -46,7 +46,5 @@ next-env.d.ts
 # design source (Figma PNG exports — not needed in repo)
 /design/
 
-# markdown notes (keep the repo's instruction files tracked)
+# markdown notes (not tracked)
 *.md
-!AGENTS.md
-!CLAUDE.md
