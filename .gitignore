@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude / local tooling
+.claude/
+
+# design source (Figma PNG exports — not needed in repo)
+/design/
+
+# markdown notes (keep the repo's instruction files tracked)
+*.md
+!AGENTS.md
+!CLAUDE.md

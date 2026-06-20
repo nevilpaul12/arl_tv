@@ -1,0 +1,11 @@
+export { Hero } from "./Hero";
+export { Story } from "./Story";
+export { Features } from "./Features";
+export { PrecisionFrame } from "./PrecisionFrame";
+export { Innovation } from "./Innovation";
+export { ClaritySlider } from "./ClaritySlider";
+export { Quote } from "./Quote";
+export { Lineup } from "./Lineup";
+export { Testimonials } from "./Testimonials";
+export { Contact } from "./Contact";
+export { Footer } from "./Footer";
